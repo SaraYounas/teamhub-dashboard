@@ -26,9 +26,10 @@
             <input
                 type="text"
                 placeholder="Search employees..."
+                id="searchInput"
                 class="search-box">
 
-            <select class="department-filter">
+            <select id="departmentFilter" class="department-filter">
 
                 <option>All Departments</option>
                 <option>Engineering</option>
@@ -46,7 +47,9 @@
 
         <section class="employee-grid">
 
-            <article class="employee-card">
+            <article class="employee-card"
+                     data-name="M Ali"
+                     data-department="Engineering">
 
                 <img
                     src="https://i.pravatar.cc/150?img=12"
@@ -68,7 +71,9 @@
 
             </article>
 
-            <article class="employee-card">
+            <article class="employee-card"
+                     data-name="Nide Karim"
+                     data-department="Design>
 
                 <img
                     src="https://i.pravatar.cc/150?img=32"
@@ -90,7 +95,9 @@
 
             </article>
 
-            <article class="employee-card">
+            <article class="employee-card"
+                     data-name="Fatima Habib"
+                     data-department="Design>
 
                 <img
                     src="https://i.pravatar.cc/150?img=45"
